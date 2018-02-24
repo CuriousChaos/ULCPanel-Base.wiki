@@ -39,6 +39,7 @@ Prints out the HOSTNAME.
 Uses IFUP on specified interface.
 
 *EXAMPLES:*
+
 `access -trs 192.168.1.7`
 
 `access -ifup wlan0`
