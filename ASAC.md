@@ -9,18 +9,31 @@ This script is linked to the `access` command with extension -net.
 
 
 EXTENSIONS:
--secure
+`-secure`
+
 Run a set of security software tools to secure your system.
--scan
+
+`-scan`
+
 Run a quick SHA1-based antivirus scan.
--net
+
+`-net`
+
 Use the `access` command.
--upall
+
+`-upall`
+
 Update all of the tools used in -secure.
 
+
 EXAMPLES:
+
 `asac -secure`
+
 `asac -scan`
+
 `asac -net -p 192.168.2.111`
+
 `asac -net -nt`
+
 `asac -upall`
