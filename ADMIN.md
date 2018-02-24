@@ -5,5 +5,7 @@ This simple command will run all commands in SUDO level. Accepts up to 9 variabl
 
 
 *EXAMPLES:*
+
 `admin echo hello`
+
 `admin ./scripts/admin ./scripts/admin echo hello`
