@@ -20,5 +20,7 @@ Use the mono package to compile C#, F#, etc.
 *EXAMPLES:*
 
 `compile -sh ./memes.sh`
+
 `compile -gpp /home/code.cpp /home/pi/Documents CPP`
+
 `compile -mono /home/pi/Desktop/stuff.cs`
