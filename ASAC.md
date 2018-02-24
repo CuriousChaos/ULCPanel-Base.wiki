@@ -32,7 +32,7 @@ Update all of the tools used in -secure.
 
 `asac -scan`
 
-`asac -net -p 192.168.2.111`
+`asac -net -trs 123.456.7.8`
 
 `asac -net -nt`
 
