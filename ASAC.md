@@ -5,10 +5,10 @@ ASAC is a small utility that is meant to be build upon by the user.
 Having a few security features, it holds a lot of potential.
 
 Script in more scans! Easily enable access to any device you *can access!*
-This script is linked to the `access` command with extension -net.
 
 
-EXTENSIONS:
+*EXTENSIONS:*
+
 `-secure`
 
 Run a set of security software tools to secure your system.
@@ -26,7 +26,7 @@ Use the `access` command.
 Update all of the tools used in -secure.
 
 
-EXAMPLES:
+*EXAMPLES:*
 
 `asac -secure`
 
@@ -37,3 +37,8 @@ EXAMPLES:
 `asac -net -nt`
 
 `asac -upall`
+
+
+*LINKED TO:*
+
+`access` command (uses it as `access %2 %3`)
