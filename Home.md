@@ -7,4 +7,4 @@ Documentation of commands will be put here.
 
 Currently, our lazy team of programmers has added documentation for:
 
-`asac` command 
+`Sike! We won't put them here! Just look at the sidebar!`
